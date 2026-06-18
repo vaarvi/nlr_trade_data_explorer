@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# DataWeb API/cache outputs are reproducible and can be large.
+data/cache/*
+!data/cache/.gitkeep
+!data/cache/batches/
+!data/cache/batches/.gitkeep
+!data/cache/raw_api/
+!data/cache/raw_api/.gitkeep
+
